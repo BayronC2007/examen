@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Practico - Vectores</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <h2>Examen Practico - Manipulacion de Vectores</h2>
+
+    <!-- Fila 1: Configuracion y acciones del vector -->
+    <div class="seccion">
+        <div class="flex-row">
+            <span class="label">Dimension:</span>
+            <select id="select-dimension-arreglo" style="width:65px;">
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="15">15</option>
+                <option value="20">20</option>
+                <option value="25">25</option>
+                <option value="30">30</option>
+            </select>
+            <button id="btn-cargar-vector" class="btn-accion">Cargar</button>
+            <button id="btn-presentar-vector" class="btn-accion">Presentar</button>
+            <button id="btn-vaciar-vector" class="btn-accion">Vaciar</button>
+        </div>
+        <div class="flex-row" style="margin-top:6px;">
+            <span class="label">Buscar:</span>
+            <input type="text" id="id-valor-busqueda" size="6" maxlength="4">
+            <span class="label" style="margin-left:12px;">Reemplazar:</span>
+            <input type="text" id="id-valor-buscar-reemplazar" size="6" maxlength="4">
+            <span class="label">→</span>
+            <input type="text" id="id-valor-reemplazo" size="6" maxlength="4">
+            <button id="btn-buscar-reemplazar" class="btn-reemplazar">Ejecutar</button>
+        </div>
+    </div>
+
+    <!-- Vector: tabla indices + valores, alineacion garantizada -->
+    <div class="seccion" style="padding:8px 12px; overflow-x: auto;">
+        <table class="vector-tbl" id="vector-wrapper">
+            <tbody>
+                <tr class="fila-indice">
+                    <td class="label-cell">indice</td>
+                    <td>0</td><td>1</td><td>2</td><td>3</td><td>4</td>
+                    <td>5</td><td>6</td><td>7</td><td>8</td><td>9</td>
+                </tr>
+                <tr class="fila-valor">
+                    <td class="label-cell">valor</td>
+                    <td>0</td><td>0</td><td>0</td><td>0</td><td>0</td>
+                    <td>0</td><td>0</td><td>0</td><td>0</td><td>0</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Fila 2: Botones de funcionalidades -->
+    <div class="seccion">
+        <div class="flex-row">
+            <span class="label">Central:</span>
+            <button id="btn-calcular-mediana" class="btn-mediana">Mediana</button>
+            <button id="btn-calcular-moda" class="btn-moda">Moda</button>
+        </div>
+        <div class="flex-row" style="margin-top:6px;">
+            <span class="label">Busqueda:</span>
+            <button id="btn-busqueda-secuencial" class="btn-secuencial">Secuencial</button>
+            <button id="btn-busqueda-binaria" class="btn-binaria">Binaria</button>
+        </div>
+        <div class="flex-row" style="margin-top:6px;">
+            <span class="label">Avanzado:</span>
+            <button id="btn-contar-primos" class="btn-primos">Primos</button>
+            <button id="btn-invertir-vector" class="btn-invertir">Invertir</button>
+            <button id="btn-frecuencia-valor" class="btn-frecuencia">Frecuencia</button>
+            <button id="btn-eliminar-duplicados" class="btn-duplicados">Sin Duplicados</button>
+        </div>
+    </div>
+
+    <!-- Resultado -->
+    <div class="seccion">
+        <input type="text" id="id-txt-respuesta" class="resultado" placeholder="Aqui se mostrara el resultado...">
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>

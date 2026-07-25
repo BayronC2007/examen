@@ -1,0 +1,31 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, sans-serif; max-width: 1024px; margin: 10px auto; padding: 0 16px; background: #f5f5f5; font-size: 15px; }
+h2 { font-size: 20px; color: #2c3e50; margin-bottom: 8px; }
+button { padding: 8px 18px; margin: 3px; cursor: pointer; font-size: 14px; border: 1px solid #999; border-radius: 5px; background: #ecf0f1; white-space: nowrap; font-weight: 600; }
+button:hover { background: #d5dbdb; }
+input, select { padding: 6px 8px; font-size: 14px; border-radius: 4px; border: 1px solid #bbb; }
+.seccion { background: white; padding: 12px 16px; margin: 6px 0; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+.seccion h3 { font-size: 15px; color: #2c3e50; margin-bottom: 6px; }
+
+/* Botones coloreados */
+.btn-mediana { background: #9b59b6; color: white; border-color: #8e44ad; }
+.btn-moda { background: #e67e22; color: white; border-color: #d35400; }
+.btn-secuencial { background: #27ae60; color: white; border-color: #1e8449; }
+.btn-binaria { background: #e74c3c; color: white; border-color: #c0392b; }
+.btn-accion { background: #34495e; color: white; border-color: #2c3e50; }
+.btn-primos { background: #1abc9c; color: white; border-color: #16a085; }
+.btn-invertir { background: #8e44ad; color: white; border-color: #7d3c98; }
+.btn-frecuencia { background: #d35400; color: white; border-color: #ba4a00; }
+.btn-reemplazar { background: #c0392b; color: white; border-color: #a93226; }
+.btn-duplicados { background: #16a085; color: white; border-color: #138d75; }
+
+.resultado { width: 100%; padding: 10px 14px; font-size: 15px; border-radius: 6px; border: 1px solid #ccc; font-family: 'Courier New', monospace; }
+.flex-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.label { font-weight: 700; color: #2c3e50; margin-right: 6px; font-size: 14px; }
+
+/* --- Vector: tabla con celdas tipo chip --- */
+.vector-tbl { border-collapse: separate; border-spacing: 4px; }
+.vector-tbl td { text-align: center; font-size: 16px; font-weight: 700; padding: 6px 0; border-radius: 6px; font-family: 'Courier New', monospace; min-width: 46px; box-shadow: 0 1px 3px rgba(0,0,0,0.15); }
+.vector-tbl .label-cell { background: none; color: #555; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; min-width: 52px; text-align: right; padding-right: 8px; box-shadow: none; font-family: 'Courier New', monospace; }
+.vector-tbl .fila-indice td:not(.label-cell) { background: #2c3e50; color: white; }
+.vector-tbl .fila-valor td:not(.label-cell) { background: #27ae60; color: white; }
